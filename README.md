@@ -4,6 +4,7 @@
   <p align="center">
 
   [![](https://img.shields.io/badge/linkedin-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/axel-aaron-arceleta/)
+  ![](https://img.shields.io/badge/Discord-Meister%23xeliia-5865F2?style=for-the-badge&logo=discord&logoColor=white)
   [![](https://img.shields.io/badge/Credly-FF6B00?style=for-the-badge&logo=credly&logoColor=white)](https://www.credly.com/users/axel-aaron-arceleta)
 
   </p>
@@ -38,7 +39,6 @@ Tool / Framework         | ![ChatGPT](https://img.shields.io/badge/ChatGPT-10A37
 Database                 | ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) ![NeonDB](https://img.shields.io/badge/NeonDB-00E599?style=for-the-badge&logo=neon&logoColor=black) ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
 Domain Knowledge         | ![Object-Oriented Programming](https://img.shields.io/badge/Object--Oriented%20Programming-6E4C13?style=for-the-badge) ![Data Analytics](https://img.shields.io/badge/Data%20Analytics-1D8348?style=for-the-badge) ![Data Structures & Algorithms](https://img.shields.io/badge/Data%20Structures%20%26%20Algorithms-2874A6?style=for-the-badge) ![Linux](https://img.shields.io/badge/Linux-333333?style=for-the-badge&logo=linux&logoColor=white) ![Computer Science](https://img.shields.io/badge/Computer%20Science-212F3C?style=for-the-badge) ![Software Development](https://img.shields.io/badge/Software%20Development-76448A?style=for-the-badge) ![Arch Linux](https://img.shields.io/badge/Arch%20Linux-1793D1?style=for-the-badge&logo=archlinux&logoColor=white) ![Cloud](https://img.shields.io/badge/Cloud-4285F4?style=for-the-badge&logo=icloud&logoColor=white) ![Infrastructure](https://img.shields.io/badge/Infrastructure-555555?style=for-the-badge)
 CI / CD                  | ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white) ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
-Skills                   | ![Valorant](https://img.shields.io/badge/Valorant-FA4454?style=for-the-badge) ![Tumutok](https://img.shields.io/badge/Tumutok-FFD700?style=for-the-badge) ![Sumidestep](https://img.shields.io/badge/Sumidestep-00FF00?style=for-the-badge) ![Pasukin ang Site](https://img.shields.io/badge/Pasukin%20ang%20Site-007AFF?style=for-the-badge)
 
 ---
 
